@@ -1,133 +1,48 @@
-<div align="center">
+<a href="https://algocents.com"><img src="art/banner.jpg" width="100%" alt="AlgoCents. If it makes sense, it makes cents. Three people talk over a drawing at a table, and a robot holds the lamp for them" /></a>
 
-# Hi, I'm Dillon Frawley 👋
+<a href="https://algocents.com/community/"><img align="right" width="30%" src="art/poster.jpg" alt="Recruiting poster: a builder points at you, and a steel robot holds up a long receipt of red check marks. We want you. Put your name on it" /></a>
 
-#### Systems Development Engineer @ AWS · `@DollarDill` · Melbourne 🦘
+# We want you
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=0891B2&center=true&vCenter=true&width=780&lines=Engineer+who+builds+tools+for+the+fun+of+it;Constraining+AI+agents+so+they+actually+behave;Turning+confident+garbage+into+reliable+work;Probably+refactoring+something+right+now)](https://github.com/DollarDill)
+We're making AI coding agents that you can trust with real work, in the open, together.
 
-[![GitHub followers](https://img.shields.io/github/followers/DollarDill?logo=github&style=for-the-badge&color=7c3aed&labelColor=111827)](https://github.com/DollarDill?tab=followers)
-[![GitHub stars](https://img.shields.io/github/stars/DollarDill?style=for-the-badge&logo=github&color=0891b2&labelColor=111827)](https://github.com/DollarDill)
+Have an idea, or are you an expert at something? Join us, mate. Bring what you know, and learn what you don't. It's free, and your name goes on what you do.
 
-</div>
+**[Join us](https://algocents.com/community/)** or come and talk on [Discord](https://discord.gg/WPq95Z5acd)
 
----
+### Start with one of these
 
-### 🧠 The short version
+- Use it on real work, then tell us how it went
+- Tell us what broke
+- Fix something, and put your name on it
 
-- I'm a software engineer from **Melbourne, Australia**  who loves building tools and AI workflows.
-- All my projects and contributions are worked on in my spare time.
-- If you like any of my work, always love to yap about it. 
-- Contact me: **dillon@algocents.com**
+<br clear="both" />
 
----
+## What we're building
 
-## 🛠️ Tech & Tools
+### [beads-superpowers](https://github.com/DollarDill/beads-superpowers) <a href="https://github.com/DollarDill/beads-superpowers"><img src="https://img.shields.io/github/stars/DollarDill/beads-superpowers?style=flat&label=%E2%98%85&labelColor=1b2a4a&color=1b2a4a" alt="Stars of beads-superpowers" /></a>
 
-<div align="center">
+Your coding agent agrees the design with you, tests first, proves its work, and remembers yesterday.
 
-**Languages**  
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+[Docs](https://algocents.com/beads-superpowers/) · [What's new](https://algocents.com/beads-superpowers/whats-new/) · [Report what broke](https://github.com/DollarDill/beads-superpowers/issues/new/choose) · [Ask or suggest](https://github.com/DollarDill/beads-superpowers/discussions)
 
-**Cloud & IaC**  
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge)
-![AWS CDK](https://img.shields.io/badge/AWS_CDK-FF9900?style=for-the-badge)
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
-![OpenTofu](https://img.shields.io/badge/OpenTofu-FFDA18?style=for-the-badge&logo=opentofu&logoColor=black)
-![CloudFormation](https://img.shields.io/badge/CloudFormation-E7157B?style=for-the-badge)
+### [reader-first](https://github.com/DollarDill/reader-first) <a href="https://github.com/DollarDill/reader-first"><img src="https://img.shields.io/github/stars/DollarDill/reader-first?style=flat&label=%E2%98%85&labelColor=1b2a4a&color=1b2a4a" alt="Stars of reader-first" /></a>
 
-**DevOps & CI**  
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+Your coding agent writes documents that a busy reader can scan, trust and act on.
 
-**AI & Agentic**  
-![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
-![LLM APIs](https://img.shields.io/badge/LLM_APIs-111827?style=for-the-badge&logo=anthropic&logoColor=white)
-![RAG](https://img.shields.io/badge/RAG-5A67D8?style=for-the-badge)
-![Agentic AI](https://img.shields.io/badge/Agentic_AI-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+[Docs](https://algocents.com/reader-first/) · [What's new](https://algocents.com/reader-first/whats-new/) · [Report what broke](https://github.com/DollarDill/reader-first/issues/new/choose) · [Ask or suggest](https://github.com/DollarDill/reader-first/discussions)
 
-**Testing**  
-![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
-![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge)
-![TDD](https://img.shields.io/badge/TDD-0E8A16?style=for-the-badge)
+## Who started it
 
-**Certifications**  
-![5x AWS Certified](https://img.shields.io/badge/5%C3%97_AWS_Certified-FF9900?style=for-the-badge)
+I'm Dillon, a platform engineer in Melbourne. I build these after hours, and I write back to you myself.
 
-<sub>Security Specialty · DevOps Engineer Professional · SysOps Administrator Associate · Developer Associate · Solutions Architect Associate</sub>
+Find me on [YouTube](https://www.youtube.com/@DollarDillTTV), [Twitch](https://www.twitch.tv/dollardillttv) and [LinkedIn](https://www.linkedin.com/in/dillonthomasfrawley/), or write to [dillon@algocents.com](mailto:dillon@algocents.com). If you like what we make, you can [buy me a coffee](https://buymeacoffee.com/dollardill).
 
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DollarDill/DollarDill/output/github-contribution-grid-snake-dark.svg" />
+  <img width="100%" src="https://raw.githubusercontent.com/DollarDill/DollarDill/output/github-contribution-grid-snake.svg" alt="A snake eats the squares of my last year on GitHub" />
+</picture>
 
----
+I also made [a snake game](https://algocents.com/#snake). Race the computer.
 
-## 📦 Stuff I've Built
-
-<table>
-  <tr>
-    <td width="100%" valign="top">
-      <p><strong>🧰 beads-superpowers</strong></p>
-      <p>Superpowers & Beads task memory for AI coding agents - supports Claude Code, Codex, OpenCode, Cursor, Gemini CLI, GitHub Copilot CLI, Kimi Code, Antigravity, Factory Droid, and Pi.</p>
-      <p>
-        <a href="https://github.com/DollarDill/beads-superpowers">
-          <img src="https://img.shields.io/badge/View_repository-111827?style=for-the-badge&logo=github&logoColor=white" alt="View repository" />
-        </a>
-        <img src="https://img.shields.io/github/stars/DollarDill/beads-superpowers?style=for-the-badge&logo=github&color=7c3aed&labelColor=111827" alt="Stars" />
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <p><strong>🐍 Snake - playable on <a href="https://dillonfrawley.com">dillonfrawley.com</a></strong></p>
-      <p>A single-player Snake game with an AI opponent and a little Hero page.</p>
-      <p>
-        <a href="https://dillonfrawley.com">
-          <img src="https://img.shields.io/badge/%E2%96%B6_Play_now-ff5555?style=for-the-badge" alt="Play now" />
-        </a>
-        <img src="https://img.shields.io/badge/Astro-BC52EE?style=for-the-badge&logo=astro&logoColor=white" alt="Astro" />
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-        <img src="https://img.shields.io/badge/Cloudflare_KV-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare KV" />
-      </p>
-    </td>
-  </tr>
-</table>
-
----
-
-## 📈 Activity
-
-<div align="center">
-
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=DollarDill&theme=tokyo-night&hide_border=true&area=true&color=0891B2&line=7C3AED&point=ffffff)](https://github.com/DollarDill)
-
-</div>
-
----
-
-## 🐍 Watch the snake eat my contributions
-
-<div align="center">
-
-![Snake animation](https://raw.githubusercontent.com/DollarDill/DollarDill/output/github-contribution-grid-snake-dark.svg)
-
-</div>
-
----
-
-<div align="center">
-
-[![Website](https://img.shields.io/badge/dillonfrawley.com-0891B2?style=for-the-badge&logo=firefoxbrowser&logoColor=white)](https://dillonfrawley.com)
-[![GitHub](https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DollarDill)
-[![Buy Me a Coffee](https://img.shields.io/badge/Buy_Me_a_Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/dollardill)
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,55:0891B2,100:111827&height=120&section=footer&animation=twinkling" alt="footer wave" />
-
-<sub>Build tools. Keep the robots honest. Touch grass occasionally. 🌱</sub>
-
-</div>
+<sub>Art made with AI. Checked by a human.</sub>
