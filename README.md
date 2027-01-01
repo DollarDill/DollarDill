@@ -38,11 +38,13 @@ I'm Dillon, a platform engineer in Melbourne. I build these after hours, and I w
 
 Find me on [YouTube](https://www.youtube.com/@DollarDillTTV), [Twitch](https://www.twitch.tv/dollardillttv) and [LinkedIn](https://www.linkedin.com/in/dillonthomasfrawley/), or write to [dillon@algocents.com](mailto:dillon@algocents.com). If you like what we make, you can [buy me a coffee](https://buymeacoffee.com/dollardill).
 
+## Watch a snake eat my contributions
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DollarDill/DollarDill/output/github-contribution-grid-snake-dark.svg" />
   <img width="100%" src="https://raw.githubusercontent.com/DollarDill/DollarDill/output/github-contribution-grid-snake.svg" alt="A snake eats the squares of my last year on GitHub" />
 </picture>
 
-I also made [a snake game](https://algocents.com/#snake). Race the computer.
+Each square is a day of mine on GitHub, and the snake eats them all. Think you can do better? [Play it, and race the computer](https://algocents.com/#snake).
 
 <sub>Art made with AI. Checked by a human.</sub>
