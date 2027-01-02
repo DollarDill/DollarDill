@@ -1,24 +1,31 @@
 <a href="https://algocents.com"><img src="art/banner.jpg" width="100%" alt="AlgoCents. If it makes sense, it makes cents. Three people talk over a drawing at a table, and a robot holds the lamp for them" /></a>
 
+# We're making AI coding agents that you can trust with real work, in the open, together
+
+Come join us. AlgoCents is a free community of experts and nerds who build with AI. Bring what you know, and learn what you don't.
+
+**[Join us](https://algocents.com/community/)** · [See the site](https://algocents.com) · [Talk on Discord](https://discord.gg/WPq95Z5acd)
+
+## We want you
+
 <a href="https://algocents.com/community/"><img align="right" width="30%" src="art/poster.jpg" alt="Recruiting poster: a builder points at you, and a steel robot holds up a long receipt of red check marks. We want you. Put your name on it" /></a>
 
-# We want you
+Pick your first thing to do:
 
-We're making AI coding agents that you can trust with real work, in the open, together.
+- **[Say hello](https://discord.gg/WPq95Z5acd).** It's free, and you don't have to be an expert
+- **[Try a tool](https://algocents.com/projects/).** Use one on real work, then tell us how it went
+- **[Report what broke](https://algocents.com/community/#something-broke).** It takes two minutes, and it helps the next person
+- **[Bring an idea](https://algocents.com/community/#i-have-a-question-or-an-idea).** Or a question. Both start a good talk
 
-Have an idea, or are you an expert at something? Join us, mate. Bring what you know, and learn what you don't. It's free, and your name goes on what you do.
+Building something of your own? Bring that too, even if it has nothing to do with our projects.
 
-**[Join us](https://algocents.com/community/)** or come and talk on [Discord](https://discord.gg/WPq95Z5acd)
-
-### Start with one of these
-
-- Use it on real work, then tell us how it went
-- Tell us what broke
-- Fix something, and put your name on it
+Help once, and your name goes on it.
 
 <br clear="both" />
 
 ## What we're building
+
+Come build these with us. An idea is enough to start.
 
 ### [beads-superpowers](https://github.com/DollarDill/beads-superpowers) <a href="https://github.com/DollarDill/beads-superpowers"><img src="https://img.shields.io/github/stars/DollarDill/beads-superpowers?style=flat&label=%E2%98%85&labelColor=1b2a4a&color=1b2a4a" alt="Stars of beads-superpowers" /></a>
 
@@ -45,6 +52,6 @@ Find me on [YouTube](https://www.youtube.com/@DollarDillTTV), [Twitch](https://w
   <img width="100%" src="https://raw.githubusercontent.com/DollarDill/DollarDill/output/github-contribution-grid-snake.svg" alt="A snake eats the squares of my last year on GitHub" />
 </picture>
 
-Each square is a day of mine on GitHub, and the snake eats them all. Think you can do better? [Play it, and race the computer](https://algocents.com/#snake).
+Each square is a day of mine on GitHub, and the snake eats them all. Think you can do better? [Play it, and race the computer](https://algocents.com/games/).
 
 <sub>Art made with AI. Checked by a human.</sub>
